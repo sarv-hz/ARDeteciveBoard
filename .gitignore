@@ -1,0 +1,32 @@
+# Unity generated files
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# IDE / editor files
+.vscode/
+.vs/
+*.sln
+*.csproj
+*.user
+*.userprefs
+
+# Unity Package Manager cache
+Packages/packages-lock.json.meta
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Crashlytics
+crashlytics-build.properties
+
+# Builds
+*.apk
+*.aab
+*.exe
+*.app
